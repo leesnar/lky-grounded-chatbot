@@ -1,0 +1,81 @@
+{
+  "executed_at_utc": "2026-12-05T07:27:49.804282+00:00",
+  "case": {
+    "id": "E03",
+    "category": "historical_grounding",
+    "question": "What did Lee Kuan Yew say about housing?",
+    "check": "Check whether the cited excerpt actually supports the answer about housing."
+  },
+  "answer": "Based on the provided historical excerpts, the views expressed by Lee Kuan Yew regarding housing focused on its role in national stability, its symbolic value of permanence, and the necessity of long-term planning.\n\n**Housing as a National Stake**\nLee Kuan Yew viewed the provision of housing as a primary method of giving citizens a personal interest in the country’s success. In 1968, he noted that providing a \"good home\" was the best way to give everyone, including harbor workers, a \"stake\" in the nation [1].\n\n**A Symbol of Permanence and Resolve**\nThe construction of permanent, multi-storey housing was framed as a signal to both citizens and the region that Singapore was a permanent entity. In 1965, he stated that these buildings were a \"guarantee\" that the people intended to \"stay and fight\" rather than flee [3]. He argued that the act of building such infrastructure demonstrated a commitment to the land, noting that a society does not build multi-storey flats if it intends to run away [3].\n\n**Planning and Implementation**\nLee Kuan Yew emphasized the pragmatic challenges of urban development, specifically the \"time-lag between planning and fruition\" [1]. He pointed out that it took five years for the Blair Plain housing complex to move from initial plans to final buildings, which highlighted the importance of \"always being ahead of your problems\" [1].\n\n**Continuous Renewal**\nHe viewed housing as part of a dynamic, \"achievement-oriented society\" [4]. He expressed a desire to see older buildings pulled down and rebuilt over time as the society progressed, suggesting that the people of Singapore were capable of such continuous improvement because they \"reached out for the moon and the stars\" and responded well to leadership [4].\n\n**Modern Interpretation**\nWhile these excerpts document a historical focus on using housing to build national identity and security during Singapore's early years of independence, they do not reflect his views on modern housing issues such as current market pricing or contemporary urban density. Historically, however, housing was clearly treated as a strategic pillar of nation-building rather than just a social service [1][3].",
+  "citations_detected": [
+    1,
+    3,
+    4
+  ],
+  "available_chunk_numbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "invalid_citations": [],
+  "retrieved_chunks": [
+    {
+      "number": 1,
+      "text": "1\nlky\\1968\\lky1008.doc\nTEXT OF SPEECH BY THE PRIME MINISTER,\nMR. LEE KUAN YEW, WHEN HE OFFICIALLY OPENED\nTHE NEW P.S.A. BLAIR PLAIN HOUSING ESTATE\nON 8TH OCTOBER, 1968\nThe opening of this Blair Plain housing complex underlines many\nthings for me tonight.  First, the time-lag between planning and fruition.  Early in\n1963, I thought the best way to give everyone, including our harbour workers, a\nstake was to give them a good home.  Five years have elapsed between the first\nplans and the final building.  It emphasises the importance of always being ahead\nof your problems, because there is a time-lag between the formulation of a\nsolution and the actual implementation.",
+      "metadata": {
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19681008.pdf",
+        "source_id": "LKY-NAS-010",
+        "title": "Opening of the PSA Blair Plain Housing Estate",
+        "chunk_number": 1,
+        "file_name": "Opening of the PSA Blair Plain Housing Estate.pdf",
+        "page": "1",
+        "date": "1968-10-08"
+      },
+      "distance": 1.1617655754089355
+    },
+    {
+      "number": 2,
+      "text": "1\nLKY/1966/LKY0821.DOC\nTRANSCRIPT OF SPEECH MADE BY THE\nPRIME MINISTER, MR. LEE KUAN YEW, AT THE NATIONAL\nDAY DINNER AND VARIETY SHOW, HELD AT THE PONGGOL\nCOMMUNITY CENTRE ON 21ST AUGUST, 1966.\nIn other words, my friends, if we want to survive never take these things\nfor granted.  You know, you just take these children and put them in the next\nisland, three, four miles out, seven miles out in Indonesia and they won’t come\ntonight.  Can you find a thousand people under canvas, microphones, lights, fairy\nlights, food and a secure, prosperous future.  You believe all this comes\nnaturally?  Well, if you do, then I say we don’t deserve to survive.",
+      "metadata": {
+        "file_name": "National Day Dinner and Variety Show at Ponggol Community Centre.pdf",
+        "page": "1",
+        "date": "1966-08-21",
+        "title": "National Day Dinner and Variety Show at Ponggol Community Centre",
+        "chunk_number": 1,
+        "source_id": "LKY-NAS-008",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19660821.pdf"
+      },
+      "distance": 1.1736418008804321
+    },
+    {
+      "number": 3,
+      "text": "in being, and for a thousand years thereafter.  And these buildings are part of the\nguarantee, for you and for me -- that we intend to stay and fight. We do not build\nthese multi-storey flats if we are going to run.  We build this because we intend\nto stay, and more people who understand this in Southeast Asia, the better and\nhealthier for all of us.\nYou have seen what the Nantah students pasted on the streets.  Raffles\nSquare and other places.  They shouted anti-national slogans.  I do not think they\nare wise.  What are they against?  What are they opposing?  What do they want\nto attack?  Do they want to reduce us to ashes?  Utter stupidity!  You know,",
+      "metadata": {
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651108.pdf",
+        "date": "1965-11-08",
+        "file_name": "Opening Ceremony of Everton Park Housing Estate.pdf",
+        "source_id": "LKY-NAS-004",
+        "chunk_number": 2,
+        "page": "14",
+        "title": "Opening Ceremony of Everton Park Housing Estate"
+      },
+      "distance": 1.1826969385147095
+    },
+    {
+      "number": 4,
+      "text": "2\nlky\\1968\\lky1008.doc\nus from dragging ourselves to the ground by having too many in the family to\ncare for.\nI would like to come back here in ten years, see all the old buildings\nand even some of the newer ones pulled down and rebuilt.  And this can be done,\nbecause this is an achievement-oriented society.  This society reaches out for the\nmoon and the stars.  If despite all the exhortation, encouragement, warnings and\ncajoling nothing happens, I would have given up the job.  But the people of\nSingapore have always been splendid in their response.\nI expect you, the workers and your union, to adjust, to change your",
+      "metadata": {
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19681008.pdf",
+        "title": "Opening of the PSA Blair Plain Housing Estate",
+        "source_id": "LKY-NAS-010",
+        "chunk_number": 1,
+        "page": "2",
+        "file_name": "Opening of the PSA Blair Plain Housing Estate.pdf",
+        "date": "1968-10-08"
+      },
+      "distance": 1.1827986240386963
+    }
+  ],
+  "manual_review": "pass"
+}

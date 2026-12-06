@@ -44,8 +44,9 @@ failure even though the citation numbers existed.
   such as `[3, 4]`.
 - The original result files contain a `manual_review` value of
   `pass`, but the later review above identified an issue in E06.
-  The original files are retained locally rather than silently
-  rewritten.
+  The original files are now also published unchanged in
+  `eval/evidence-original/`. This follow-up review documents the E06
+  issue without silently changing the original result.
 - These six cases are a small evaluation set and do not establish
   overall reliability.
 

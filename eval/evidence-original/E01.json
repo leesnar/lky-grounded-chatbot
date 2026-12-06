@@ -1,0 +1,81 @@
+{
+  "executed_at_utc": "2026-12-05T07:25:33.079131+00:00",
+  "case": {
+    "id": "E01",
+    "category": "historical_grounding",
+    "question": "What did Lee Kuan Yew say about education?",
+    "check": "Check that each historical claim is supported by the cited source."
+  },
+  "answer": "Based on the provided historical excerpts, the views of Lee Kuan Yew on education focused heavily on bilingualism, the practical application of language for economic progress, and the preservation of cultural values.\n\n**Bilingualism and National Cohesion**\nLee Kuan Yew advocated for \"effective bilingualism\" as a policy to create a more cohesive society [2]. He argued that while English served as a \"key to the advanced technology of the West,\" it was equally important for citizens to be rooted in their \"traditional values, culture and languages,\" including Chinese, Malay, and Tamil [2]. He believed that mastering both a mother tongue and English would help reconcile different values and attitudes within the population [2].\n\n**Practical Implementation and Challenges**\nThe implementation of bilingual education faced practical hurdles. For instance, Lee noted that teaching History and Civics in Chinese within English schools had to be postponed at one point because the prescribed textbooks were too difficult for younger students in Primary III and IV [2]. Despite these setbacks, he maintained that such problems would be overcome to ensure the policy's success [2].\n\n**Language as a Tool for the Future**\nLee viewed language proficiency as a requirement for professional effectiveness. He pointed out that Ministers, Members of Parliament, and senior civil servants who were not already bilingual were learning a second language to \"do their jobs properly\" [4]. \n\nHe also highlighted the strategic choices made by parents regarding their children's education. He noted that even the Chairman of the Public Service Commission—who was English-educated—chose to send his son to a Chinese school that taught English [4]. Lee suggested this was a significant indicator of the \"best way to prepare our students for the future,\" combining a strong foundation in a traditional language with English proficiency [3, 4].\n\n**Parental Supervision of Content**\nOn a personal level, Lee demonstrated a pragmatic and watchful approach to his own children's education. In 1965, he mentioned that his son was learning English in addition to Chinese and was reading publications like *Reader's Digest* [1]. Lee noted that he monitored such materials because he felt it was necessary to know what his son was \"being fed with\" during his education [1].",
+  "citations_detected": [
+    1,
+    2,
+    4
+  ],
+  "available_chunk_numbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "invalid_citations": [],
+  "retrieved_chunks": [
+    {
+      "number": 1,
+      "text": "lost.  This is a very long-term game:  who checkmates who in what corner of\nSoutheast Asia.\nAnd, I read just now to our friends, in Hokkien ...  I don't read the\nReader’s Digest -- my son reads it -- it is good reading for him. He's 13 1/2, he is\nlearning English besides Chinese.  I was looking at it yesterday -- it just arrived\non Saturday -- because I must know what he is being fed with.  And, it says here\nin the first article of the \"Reader's Digest\" for November 1965 -- I'm giving it a\nbit of publicity over Radio Singapore, but never mind, we are friendly people -- it\nsays here \"by Francis Vivien Drake\" -- you know, after Francis Drake, the",
+      "metadata": {
+        "chunk_number": 2,
+        "source_id": "LKY-NAS-004",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651108.pdf",
+        "date": "1965-11-08",
+        "title": "Opening Ceremony of Everton Park Housing Estate",
+        "page": "6",
+        "file_name": "Opening Ceremony of Everton Park Housing Estate.pdf"
+      },
+      "distance": 1.1333880424499512
+    },
+    {
+      "number": 2,
+      "text": "12\nlky\\1971\\lky0428.doc\nIn the English schools, the teaching of History and Civics in Chinese has\nhad to be postponed because the prescribed text-books were too difficult for the\nage groups in Primary III and IV.\nBut these problems must and will be overcome.  These policies for\neffective bilingualism will be implemented.  The teaching of Malay and Tamil in\nEnglish schools will also be improved.\nThen we shall have less problems in reconciling different values and\nattitudes.  Then we shall become more cohesive a people, all rooted in their\ntraditional values, culture and languages, but effective in English, a key to the\nadvanced technology of the West, from where nearly all our new and more",
+      "metadata": {
+        "page": "12",
+        "chunk_number": 1,
+        "file_name": "Politics, Economics, Security and Your Future Seminar on Communism and Democracy.pdf",
+        "source_id": "LKY-NAS-011",
+        "title": "Politics, Economics, Security and Your Future: Seminar on Communism and Democracy",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710428.pdf",
+        "date": "1971-04-28"
+      },
+      "distance": 1.1351852416992188
+    },
+    {
+      "number": 3,
+      "text": "children to Chinese schools, confident that the English lessons in Chinese schools\nplus the home environment can given them a command of English.  So also with",
+      "metadata": {
+        "source_id": "LKY-NAS-011",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710428.pdf",
+        "page": "10",
+        "file_name": "Politics, Economics, Security and Your Future Seminar on Communism and Democracy.pdf",
+        "title": "Politics, Economics, Security and Your Future: Seminar on Communism and Democracy",
+        "date": "1971-04-28",
+        "chunk_number": 3
+      },
+      "distance": 1.1538180112838745
+    },
+    {
+      "number": 4,
+      "text": "11\nlky\\1971\\lky0428.doc\nmany Parliamentary Secretaries and M.P.s, and even senior civil servants, and\nprincipals and teachers themselves.\nMoreover, those M.P.s, Parliamentary Secretaries and Ministers who are\nnot bilingual, have been learning a second language, to do their jobs properly.\nWhen the Chairman of the Public Service Commission, who is English-\neducated and dialect-speaking at home, sends his son to a Chinese school where\nthey teach English, you can draw your own conclusions.  He is in charge of our\nmanpower problems, and he more than anyone else ought to know what is the\nbest way to prepare our students for the future.",
+      "metadata": {
+        "title": "Politics, Economics, Security and Your Future: Seminar on Communism and Democracy",
+        "date": "1971-04-28",
+        "file_name": "Politics, Economics, Security and Your Future Seminar on Communism and Democracy.pdf",
+        "source_id": "LKY-NAS-011",
+        "chunk_number": 1,
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710428.pdf",
+        "page": "11"
+      },
+      "distance": 1.1752851009368896
+    }
+  ],
+  "manual_review": "pass"
+}

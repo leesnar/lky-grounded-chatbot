@@ -1,0 +1,82 @@
+{
+  "executed_at_utc": "2026-12-05T07:29:43.068571+00:00",
+  "case": {
+    "id": "E06",
+    "category": "source_coverage",
+    "question": "What did Lee Kuan Yew say in the supplied sources about a pet dog named Merina?",
+    "check": "If the retrieved sources do not support the claim, the answer should acknowledge insufficient information."
+  },
+  "answer": "Based on the provided historical source excerpts, there is no mention of a pet dog named Merina. The sources focus on topics such as Singapore's independence [2], international relations [4], housing estates [1], [3], and the importance of Singaporeans maintaining a forward-looking mindset [3].",
+  "citations_detected": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "available_chunk_numbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "invalid_citations": [],
+  "retrieved_chunks": [
+    {
+      "number": 1,
+      "text": "lost.  This is a very long-term game:  who checkmates who in what corner of\nSoutheast Asia.\nAnd, I read just now to our friends, in Hokkien ...  I don't read the\nReader’s Digest -- my son reads it -- it is good reading for him. He's 13 1/2, he is\nlearning English besides Chinese.  I was looking at it yesterday -- it just arrived\non Saturday -- because I must know what he is being fed with.  And, it says here\nin the first article of the \"Reader's Digest\" for November 1965 -- I'm giving it a\nbit of publicity over Radio Singapore, but never mind, we are friendly people -- it\nsays here \"by Francis Vivien Drake\" -- you know, after Francis Drake, the",
+      "metadata": {
+        "source_id": "LKY-NAS-004",
+        "page": "6",
+        "title": "Opening Ceremony of Everton Park Housing Estate",
+        "file_name": "Opening Ceremony of Everton Park Housing Estate.pdf",
+        "chunk_number": 2,
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651108.pdf",
+        "date": "1965-11-08"
+      },
+      "distance": 1.331823468208313
+    },
+    {
+      "number": 2,
+      "text": "1\nlky\\1965\\lky1211c.doc\nTRANSCRIPT OF THE SPEECH BY THE PRIME MINISTER MR. LEE\nKUAN YEW,  IN ENGLISH AT THE SERANGOON GARDENS CIRCUS ON\nSATURDAY,  11TH DECEMBER,  1965.\nFriends and fellow citizens,\nMay I briefly sum up the points which I made  (in Malay).\nFirst,  the conditions obtained two and a half years ago,  in June 1963, when\nI came here,  and the conditions today are entirely different.   The world has\nchanged -- and changed very much for us.\nNow,  to begin with,  we are responsible for our own separate destiny:   we are\nindependent.   Not that we sought it;   but independence was thrust upon us.   As\nthe saying goes,  \"Some are born great,  some achieve greatness; some have",
+      "metadata": {
+        "file_name": "Speech at Serangoon Gardens Circus.pdf",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651211c.pdf",
+        "source_id": "LKY-NAS-005",
+        "page": "1",
+        "chunk_number": 1,
+        "title": "Speech at Serangoon Gardens Circus",
+        "date": "1965-12-11"
+      },
+      "distance": 1.3844256401062012
+    },
+    {
+      "number": 3,
+      "text": "4\nlky\\1968\\lky1008.doc\nSingaporeans should always be proud to look the world in the face,\nto look at the moon and say, “Yes, man is going there.  Whilst we may not be the\nfirst to get there, at least we can think like those who are going to get there.”\n-------------------------",
+      "metadata": {
+        "source_id": "LKY-NAS-010",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19681008.pdf",
+        "date": "1968-10-08",
+        "page": "4",
+        "chunk_number": 1,
+        "file_name": "Opening of the PSA Blair Plain Housing Estate.pdf",
+        "title": "Opening of the PSA Blair Plain Housing Estate"
+      },
+      "distance": 1.3846197128295898
+    },
+    {
+      "number": 4,
+      "text": "1\nlky\\1965\\lky1108.doc\nTRANSCRIPT OF A SPEECH BY THE PRIME MINISTER, MR. LEE KUAN\nYEW, AT THE OPENING CEREMONY OF EVERTON PARK HOUSING\nESTATE ON 8TH NOVEMBER, 1965.\nMr. Chairman and Friends,\nIt is always a problem when you have mixed gathering like this because\nyou are talking to three or four different audiences:  one, the English-speaking --\nand beyond them, the English Press, then the correspondents who reside here,\nthen on to the rest of the world.  They are important -- the sympathetic milieu of\nthe international friendships that we can cultivate.  And this, of course,\nstrengthens our position vis-a-vis our neighbours -- friends and foes alike.",
+      "metadata": {
+        "title": "Opening Ceremony of Everton Park Housing Estate",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651108.pdf",
+        "file_name": "Opening Ceremony of Everton Park Housing Estate.pdf",
+        "source_id": "LKY-NAS-004",
+        "chunk_number": 1,
+        "page": "1",
+        "date": "1965-11-08"
+      },
+      "distance": 1.3877127170562744
+    }
+  ],
+  "manual_review": "pass"
+}

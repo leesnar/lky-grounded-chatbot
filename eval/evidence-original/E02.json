@@ -1,0 +1,82 @@
+{
+  "executed_at_utc": "2026-12-05T07:27:13.652235+00:00",
+  "case": {
+    "id": "E02",
+    "category": "historical_grounding",
+    "question": "What did Lee Kuan Yew say about Singapore's independence and security?",
+    "check": "Check source relevance, historical context, and citations."
+  },
+  "answer": "Based on the provided historical excerpts, the perspective of Lee Kuan Yew regarding Singapore’s independence and security can be summarized through several key themes:\n\n**The Unique Nature of Independence**\nThe circumstances under which Singapore acquired sovereignty over its territory and military bases were described as unique in the history of colonial revolutions [1]. For several years, specifically from 1959 to 1965, the government’s planning was based on the assumption that Singapore would remain part of Peninsular Malaya [2]. However, the accommodations required for Singapore to function as part of the Federation were ultimately not acceptable to Malaysia, leading to the events of August 9, 1965 [4].\n\n**Security and Military Bases**\nSecurity was a primary driver for the British interest in the formation of Malaysia, as they sought security of tenure for their military bases [1]. During this period, Singapore was characterized as a volatile and anti-colonial environment where people were prone to speaking up against colonial rule [1].\n\n**Threats to Stability and Survival**\nNational security was also framed in the context of internal stability and the avoidance of communal or ideological conflict:\n*   **Chauvinism:** There was a warning against falling into chauvinist traps or responding to propaganda from Malay ultras who characterized Singapore as a Chinese nation [3].\n*   **Communism:** The destiny of the region was heavily shaped by the 1948 armed revolt by the Malayan Communist Party [4]. Opponents also attempted to undermine the government’s international standing by telling the Americans that the People's Action Party (PAP) was non-communist, which they intended to mean pro-communist [3].\n*   **National Reflex:** A significant concern for long-term security was the lack of a large core of people who possessed the reflexes for national survival as opposed to merely individual survival [4].\n\n**Pragmatism and Education**\nThe approach to ensuring a better future for Singapore involved an education system designed to equip the youth for the challenges of making the country a rewarding place to live [2]. Following independence, the stance was that the nation had to live with the historical events it inherited, including both the successes and mistakes of the past [4].\n\n*Note: This response is an interpretation inspired by the provided historical sources and does not claim to be a statement by Lee Kuan Yew.*",
+  "citations_detected": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "available_chunk_numbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "invalid_citations": [],
+  "retrieved_chunks": [
+    {
+      "number": 1,
+      "text": "1\nlky\\1965\\lky1221.doc\nTRANSCRIPT OF A SPEECH MADE BY THE PRIME MINISTER,\nMR. LEE KUAN YEW AT NAVAL BASE ON 21ST DECEMBER, 1965,\nDURING CELEBRATIONS OF SINGAPORE'S INDEPENDENCE BY\nRESIDENTS \nFriends,\nMay I just summarise briefly what I have said in Malay.\nI think the circumstances in which we came to acquire sovereignty over\nour own territory and over the bases are probably unique in the history of\ncolonial revolutions.  As far as the British were concerned, the whole idea of\nhaving Malaysia was because there would be security of tenure for their bases.\nYou know, Singapore is a volatile place:  people speak up; they are anti-colonial:",
+      "metadata": {
+        "chunk_number": 1,
+        "file_name": "Speech at Naval Base during Independence Celebrations.pdf",
+        "title": "Speech at Naval Base during Independence Celebrations",
+        "date": "1965-12-21",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651221.pdf",
+        "page": "1",
+        "source_id": "LKY-NAS-006"
+      },
+      "distance": 0.7204548716545105
+    },
+    {
+      "number": 2,
+      "text": "1\nlky\\1971\\lky0428.doc\nADDRESS BY THE PRIME MINISTER, MR. LEE KUAN YEW,\nAT THE SEMINAR ON COMMUNISM AND DEMOCRACY,\nWEDNESDAY, 28TH APRIL, 1971\nPOLITICS, ECONOMICS, SECURITY AND YOUR FUTURE\nIn your eleven and a half years in school, my colleagues and I have been trying\nto give you the kind of education which will prepare and equip you for your part in\nmaking Singapore a better place to live in.  If you have done your share of work,\nincluding extra-curricular activities, you will find life in Singapore a rewarding\nchallenge.\nFor six years, 1959 to 1965, we planned on the basis of a Singapore which\nwould be together with Peninsular Malaya.  On August 9, 1965, we became",
+      "metadata": {
+        "title": "Politics, Economics, Security and Your Future: Seminar on Communism and Democracy",
+        "date": "1971-04-28",
+        "source_id": "LKY-NAS-011",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710428.pdf",
+        "chunk_number": 1,
+        "file_name": "Politics, Economics, Security and Your Future Seminar on Communism and Democracy.pdf",
+        "page": "1"
+      },
+      "distance": 0.7708443403244019
+    },
+    {
+      "number": 3,
+      "text": "15\nlky\\1965\\lky1108.doc\nfear that even if they were to graduate from the University they might not want to\nreturn home because they want to seek jobs here.\nIf they want to oppose anything, I say they should go back to their own\ncountry and talk truculently there if they wish and are allowed to.  Singapore is\nstable, and what do they want to start trouble here for?\nIf you want to survive then you should not fall into these chauvinist traps.\nDo you know some of the propaganda tactics used by the Malay ultras? They say\nSingapore is a Chinese nation.\nThey also told the Amercians: \"We are Malaya and we are anti-\ncommunist, but the PAP are non-communist\",  meaning pro-communist, and the",
+      "metadata": {
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651108.pdf",
+        "page": "15",
+        "date": "1965-11-08",
+        "source_id": "LKY-NAS-004",
+        "file_name": "Opening Ceremony of Everton Park Housing Estate.pdf",
+        "chunk_number": 1,
+        "title": "Opening Ceremony of Everton Park Housing Estate"
+      },
+      "distance": 0.7742099165916443
+    },
+    {
+      "number": 4,
+      "text": "5\nlky\\1971\\lky0428.doc\nso established in Malaya, that the changes and accommodation necessary, with\nSingapore as part of the Federation, were not acceptable to Malaysia.\nWe have to live with what has happened.  Events which took place before\nyou were born, in 1945, and again in 1948, when the Malayan Communist Party\nstaged its revolt in an armed bid for power, have shaped our destiny. You have\ninherited the past, including the mistakes and the successes of those before you.\nThere is as yet no large core of people in Singapore to provide the reflexes\nfor national, as against individual survival.  We must make a habit of putting",
+      "metadata": {
+        "title": "Politics, Economics, Security and Your Future: Seminar on Communism and Democracy",
+        "source_id": "LKY-NAS-011",
+        "source_url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19710428.pdf",
+        "page": "5",
+        "date": "1971-04-28",
+        "chunk_number": 1,
+        "file_name": "Politics, Economics, Security and Your Future Seminar on Communism and Democracy.pdf"
+      },
+      "distance": 0.7925113439559937
+    }
+  ],
+  "manual_review": "pass"
+}
